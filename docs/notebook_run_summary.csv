@@ -1,0 +1,14 @@
+metric,value,source
+total_images,4200,stored notebook output
+normal_images,3500,stored notebook output
+tb_images,700,stored notebook output
+train_images,2940,stored notebook output
+validation_images,630,stored notebook output
+test_images,630,stored notebook output
+test_normal,525,stored notebook output
+test_tb,105,stored notebook output
+accuracy,0.9825,stored notebook output
+roc_auc,0.9968616780045352,stored notebook output
+precision,0.9196,stored notebook output
+recall,0.9810,stored notebook output
+test_loss,0.0794,stored notebook output

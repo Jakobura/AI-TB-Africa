@@ -1,0 +1,55 @@
+# Flutter / Android generated files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+.idea/
+.vscode/
+*.iml
+**/.gradle/
+**/.kotlin/
+**/local.properties
+**/GeneratedPluginRegistrant.java
+**/flutter/ephemeral/
+**/key.properties
+*.jks
+*.keystore
+*.apk
+*.aab
+*.exe
+*.dll
+*.so
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tfenv/
+.ipynb_checkpoints/
+# Data and locally generated artifacts (not for public commit)
+/data/
+/artifacts/
+/backend/models/
+*.keras
+*.h5
+*.hdf5
+*.dcm
+*.dicom
+*.xlsx
+*.csv
+!docs/notebook_run_summary.csv
+# Only two reviewed project TFLite assets belong in source
+*.tflite
+!assets/models/tbai_africa_model.tflite
+!assets/models/tbai_africa_cam_model.tflite
+# Secrets and OS files
+.env
+.env.*
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+*.log

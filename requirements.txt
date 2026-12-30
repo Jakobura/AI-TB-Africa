@@ -1,0 +1,10 @@
+# TensorFlow and Keras versions from the notebook / checkpoint metadata.
+# Other packages were imported but their exact historical versions were not recorded.
+tensorflow==2.21.0
+keras==3.12.1
+numpy
+pandas
+matplotlib
+Pillow
+scikit-learn
+jupyterlab

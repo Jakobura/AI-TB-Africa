@@ -1,0 +1,24 @@
+{
+  "base_model": "densenet121",
+  "augmentation_layer": "augmentation",
+  "feature_output_shape": [
+    1,
+    7,
+    7,
+    1024
+  ],
+  "model_input_shape": [
+    null,
+    224,
+    224,
+    3
+  ],
+  "output_shape": [
+    null,
+    1
+  ],
+  "labels": [
+    "Normal",
+    "Tuberculosis"
+  ]
+}
