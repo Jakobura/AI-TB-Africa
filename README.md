@@ -70,3 +70,10 @@ See [reproducibility notes](docs/REPRODUCIBILITY.md) before using or comparing m
 ## Citation and permissions
 
 Cite the article by its DOI and copy the complete author list from the publisher. The repository's software citation metadata identifies John Onyango Agumba as the project contact, not as the sole paper author. No software/model license was inferred or granted by this packaging exercise. Confirm contributor approval and dataset-derived model redistribution rights before publishing publicly or selecting a license. Third-party datasets are not included.
+
+
+## Research collaboration and reuse
+
+- [Research profile and related projects](https://github.com/Jakobura) · [ORCID](https://orcid.org/0000-0003-1990-9137)
+- [Contributing and research collaboration](CONTRIBUTING.md)
+
