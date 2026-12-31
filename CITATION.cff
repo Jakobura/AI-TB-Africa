@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the linked BMJ Innovations publication; verify its complete author list and publication details at the DOI."
+message: "Cite this DOI for the archived software version v0.1.0-rc.1; for later revisions cite the exact revision used. Consult underlying sources for further attribution."
 title: "AI-TB Africa: research code and deployment prototype"
 type: software
 authors:
@@ -10,3 +10,7 @@ identifiers:
   - type: other
     value: "https://doi.org/10.1136/bmjinnov-2026-001624"
     description: "Related article DOI (not a software DOI)"
+version: "v0.1.0-rc.1"
+date-released: 2026-12-30
+doi: "10.5281/zenodo.25817587"
+repository-code: "https://github.com/Jakobura/AI-TB-Africa"
