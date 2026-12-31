@@ -81,3 +81,11 @@ Cite the article by its DOI and copy the complete author list from the publisher
 ## Reproducibility and examples
 
 See [reproducible examples and verification guidance](examples/README.md). These demonstrate the documented workflow and do not establish independent scientific validation.
+
+
+## Research pre-release and collaboration
+
+- Versioned source archive: [v0.1.0-rc.1](https://github.com/Jakobura/AI-TB-Africa/releases/tag/v0.1.0-rc.1).
+- Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/AI-TB-Africa/issues/1).
+
+This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
