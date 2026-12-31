@@ -1,5 +1,7 @@
 # AI-TB Africa (TBAI Africa)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25817587.svg)](https://doi.org/10.5281/zenodo.25817587)
+
 Research code and offline chest X-ray classification prototype associated with the following publication:
 
 **Agumba et al. (2026).** *Development and Deployment of an Explainable Deep Learning Prediction Model for Tuberculosis Detection from Chest X-rays in Resource-Constrained High-Burden Settings.* BMJ Innovations. [DOI: 10.1136/bmjinnov-2026-001624](https://doi.org/10.1136/bmjinnov-2026-001624).
@@ -89,3 +91,7 @@ See [reproducible examples and verification guidance](examples/README.md). These
 - Independent reproducibility and collaboration: [open research issue](https://github.com/Jakobura/AI-TB-Africa/issues/1).
 
 This is a research pre-release, not a production-ready or independently validated release. Existing licensing terms remain unchanged.
+
+## Archived software citation
+
+The exact GitHub release [v0.1.0-rc.1](https://github.com/Jakobura/AI-TB-Africa/releases/tag/v0.1.0-rc.1) is archived on Zenodo: **[10.5281/zenodo.25817587](https://doi.org/10.5281/zenodo.25817587)**. Cite this DOI when using that specific software archive.
